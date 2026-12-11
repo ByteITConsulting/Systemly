@@ -26,6 +26,6 @@
     "eslint": "^9",
     "sass": "^1.77.8",
     "typescript": "^5.5.4",
-    "typescript-eslint": "^8.66.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
